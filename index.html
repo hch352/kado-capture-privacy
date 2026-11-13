@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kado 雲端查詢擷取 隱私權政策</title>
+<style>
+  body { max-width: 760px; margin: 32px auto; padding: 0 16px; font: 16px/1.75 "Microsoft JhengHei", "PingFang TC", sans-serif; color: #222; background: #fff; }
+  h1 { font-size: 1.6em; } h2 { font-size: 1.2em; margin-top: 1.8em; }
+  .en { color: #444; border-top: 1px solid #ccc; margin-top: 3em; padding-top: 1em; font-family: system-ui, sans-serif; }
+  small { color: #666; }
+</style>
+</head>
+<body>
+<h1>Kado 雲端查詢擷取 隱私權政策</h1>
+<p><small>生效日期：2026 年 11 月 13 日</small></p>
+
+<p>「Kado 雲端查詢擷取」（以下稱本工具）是一個 Microsoft Edge 擴充功能，供台灣特定診所的醫師在看診時，把健保雲端查詢系統目前這一頁的資料，存到<strong>診所自己內網的伺服器</strong>，再帶入診所的病歷系統。本工具<strong>不是</strong>衛生福利部中央健康保險署的產品，與健保署沒有任何關係。</p>
+
+<h2>本工具讀取哪些資料</h2>
+<p>只有在醫師按下「擷取本頁」時，本工具才會讀取當下這個分頁的雲端查詢頁面，內容包括：</p>
+<ul>
+  <li>頁面上的表格內容，例如用藥紀錄、檢驗結果、檢查及病理報告全文。</li>
+  <li>頁面上部分遮蔽的身分證號與生日，用來確認是哪一位病人。</li>
+  <li>頁面上的篩選條件，例如查詢期間。</li>
+  <li>這一頁的截圖。截圖是畫面的原樣，會包含頁面上顯示的內容。</li>
+  <li>如果診所伺服器無法自動對應病人，醫師可以手動輸入完整身分證號，用來比對病人。</li>
+</ul>
+<p>本工具<strong>不會</strong>在背景自動執行、不會讀取其他網站、不會記錄瀏覽紀錄，也不會向健保署發出新的查詢。</p>
+
+<h2>資料送到哪裡</h2>
+<p>擷取的資料只會送到<strong>診所工程師在本工具設定頁填寫的伺服器</strong>，也就是該診所內網的伺服器。</p>
+<ul>
+  <li>本工具的開發者不會收到任何資料。</li>
+  <li>本工具沒有使用任何第三方伺服器、分析服務或廣告服務。</li>
+  <li>資料不會出售、出租或轉讓給任何人，也不會用於廣告或醫療照護以外的用途。</li>
+</ul>
+
+<h2>本工具在電腦上保存什麼</h2>
+<p>本工具只在瀏覽器的擴充功能儲存空間保存兩項設定：診所伺服器的網址，以及連線用的權杖。擷取到的病人資料和截圖不會保存在本工具內，送出後就不留存。</p>
+
+<h2>診所伺服器如何保存</h2>
+<p>資料送到診所伺服器之後，由該診所依《個人資料保護法》、《醫療法》及相關法規管理：</p>
+<ul>
+  <li>表格資料只保留 3 天，期滿自動刪除。</li>
+  <li>截圖依該診所的病歷保存規定保存，並限制可讀取的人員。</li>
+  <li>伺服器只接受持有權杖的連線，並記錄每次擷取和讀取的操作紀錄。</li>
+</ul>
+
+<h2>病人的權利</h2>
+<p>病人如果要查詢、閱覽或更正自己的資料，請直接向就診的診所提出。</p>
+
+<h2>政策變更</h2>
+<p>本政策如有修改，會更新本頁並修改上方的生效日期。</p>
+
+<h2>聯絡方式</h2>
+<p>對本政策有疑問，請寫信到：<strong>hch352@gmail.com</strong></p>
+
+<div class="en">
+<h2>English summary</h2>
+<p>"Kado 雲端查詢擷取" is a Microsoft Edge extension for internal use by specific clinics in Taiwan. It is not affiliated with Taiwan's National Health Insurance Administration.</p>
+<ul>
+  <li><strong>When it runs:</strong> Only when a physician clicks "擷取本頁" (Capture this page). It reads the current NHI MediCloud page in that tab: table contents (medications, lab results, exam and pathology reports), the partially masked ID number and birth date shown on the page, the page filters, and a screenshot of the page. If needed, the physician may type the full patient ID number to match the patient.</li>
+  <li><strong>Where data goes:</strong> Only to the clinic's own intranet server, whose address is entered on the extension's options page by the clinic's engineer. The developer receives no data. No third-party servers, analytics or advertising are used. Data is never sold or transferred, and is used only for patient care.</li>
+  <li><strong>Stored in the browser:</strong> Only the server address and access token. Captured patient data is not kept in the extension.</li>
+  <li><strong>On the clinic server:</strong> Structured data is deleted automatically after 3 days. Screenshots are kept under the clinic's medical-record retention rules with restricted access.</li>
+  <li><strong>Contact:</strong> hch352@gmail.com</li>
+</ul>
+</div>
+</body>
+</html>
